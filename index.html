@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Syahrul Babu Salam</title>
+<meta name="description" content="Portofolio Syahrul Babu Salam: desainer grafis, multimedia, dan IT Support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c-bg:#f7f7fa; --c-ink:#202127; --c-ink-2:#292c34; --c-body:#666976; --c-line:#dcdde5; --c-accent:#5c62b2; --c-label:#6066a6;
+  --c-blue:#0c8ce9; --c-dark:#191b22; --c-tag:#ececf3; --c-tag-ink:#565b6e; --c-mute:#777c89; --c-contact:#eceef8;
+  --fs-label:11px; --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fs-h2:47px; --fs-h1:96px; --fs-about:54px; --fs-proj:81px; --fs-skill:49px; --fs-contact:72px;
+  --pad-x:100px; --nav-h:88px; --radius:24px; --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{font-family:var(--font);background:var(--c-bg);color:var(--c-ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--pad-x)}
+.label{font-size:var(--fs-label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label);line-height:14px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav-h);background:rgba(247,247,250,.94);backdrop-filter:blur(12px)}
+.nav__inner{height:100%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--c-line);position:relative}
+.nav__logo{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.nav__list{display:flex;gap:44px;margin-right:233px}
+.nav__link{font-size:13px;font-weight:500;color:#666976}
+.nav__link--active{font-weight:600;color:var(--c-ink)}
+.nav__toggle{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative}
+.nav__bar,.nav__bar::before,.nav__bar::after{position:absolute;left:11px;width:22px;height:2px;background:var(--c-ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.nav__bar{top:21px}.nav__bar::before,.nav__bar::after{content:"";left:0}
+.nav__bar::before{top:-7px}.nav__bar::after{top:7px}
+.nav__toggle[aria-expanded="true"] .nav__bar{background:transparent}
+.nav__toggle[aria-expanded="true"] .nav__bar::before{transform:translateY(7px) rotate(45deg)}
+.nav__toggle[aria-expanded="true"] .nav__bar::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* HERO */
+.hero{position:relative;height:804px}
+.hero__aurora{position:absolute;right:0;top:-88px;width:1115px;max-width:none;pointer-events:none}
+.hero__light{position:absolute;left:calc(50% + 60px);top:10px;width:520px;max-width:none;pointer-events:none}
+.hero .wrap{position:relative;height:100%}
+.hero__main{height:747px;padding-top:118px;position:relative}
+.hero__eyebrow{display:block;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.17em;color:var(--c-accent)}
+.hero__title{margin:30px 0 0 -6px;font-size:var(--fs-h1);line-height:101px;font-weight:600;letter-spacing:-.065em;max-width:640px}
+.hero__title em{font-style:normal;color:var(--c-blue)}
+.hero__role{margin-top:41px;font-size:23px;line-height:28px;font-weight:500;color:#565a69}
+.hero__text{margin-top:18px;max-width:480px;font-size:var(--fs-md);line-height:22px;color:var(--c-body)}
+.hero__actions{margin-top:36px;display:flex;align-items:center;gap:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;width:218px;height:56px;border-radius:12px;background:var(--c-ink);color:#fff;font-size:var(--fs-sm);font-weight:600}
+.link-arrow{font-size:var(--fs-sm);font-weight:600}
+.hero__photo{position:absolute;right:38px;top:164px;width:346px;height:434px;border-radius:var(--radius);box-shadow:0 0 0 1px rgba(255,255,255,.85);overflow:hidden}
+.hero__photo img{width:100%;height:100%;object-fit:cover}
+.hero__foot{border-top:1px solid var(--c-line);padding:25px 78px 0 0;display:flex;justify-content:flex-end;font-size:10px;line-height:12px;font-weight:600;letter-spacing:.12em;color:var(--c-body);text-transform:uppercase}
+
+/* ABOUT */
+.about{padding-top:67px;background:var(--c-bg)}
+.about__row{margin-top:43px;display:grid;grid-template-columns:390px 1fr;gap:100px;align-items:start}
+.about__photo{width:390px;height:470px;border-radius:var(--radius);overflow:hidden}
+.about__photo img{width:100%;height:100%;object-fit:cover}
+.about__body{margin-top:-21px;max-width:685px}
+.about__title{font-size:var(--fs-about);line-height:61px;font-weight:600;letter-spacing:-.05em}
+.about__title em{font-style:normal;display:block;color:var(--c-blue)}
+.about__text{margin-top:32px;font-size:var(--fs-lg);line-height:27px;color:#626673}
+.about__text strong{font-weight:600;color:#2e313b}
+.tags{margin-top:21px;display:flex;flex-wrap:wrap;gap:10px}
+.tags__item{height:38px;padding:0 35px;display:inline-flex;align-items:center;border-radius:19px;background:var(--c-tag);color:var(--c-tag-ink);font-size:12px;font-weight:500}
+.edu{margin-top:42px;display:flex;align-items:flex-start;gap:51px}
+.edu__label{font-size:11px;line-height:14px;font-weight:600;letter-spacing:.12em;color:#757a87}
+.edu__title{margin-top:12px;font-size:23px;line-height:30px;font-weight:600;letter-spacing:-.02em;color:var(--c-ink-2)}
+.edu__school{margin-top:9px;font-size:var(--fs-md);line-height:20px;color:#666a78}
+.edu__crest{width:98px;height:98px;margin-top:-8px;flex:none}
+.rule{margin-top:75px;height:1px;background:#dfe0e7}
+.about{padding-bottom:50px}
+
+/* EXPERIENCE */
+.exp{padding:63px 0 170px}
+.exp__grid{margin-top:34px;display:grid;grid-template-columns:423px 1fr;gap:120px;align-items:start}
+.exp__title{font-size:var(--fs-h2);line-height:52px;font-weight:600;letter-spacing:-.04em;margin-top:-1px}
+.exp__photos{margin-top:38px;display:grid;gap:58px}
+.exp__photos img{width:423px;height:130px;object-fit:cover;border-radius:16px}
+.timeline{position:relative;margin-top:2px}
+.timeline::before{content:"";position:absolute;left:5px;top:11px;height:435px;width:1px;background:#d6d8e4}
+.timeline__item{position:relative;padding-left:43px;margin-bottom:92px;max-width:600px}
+.timeline__item:last-child{margin-bottom:0}
+.timeline__item::before{content:"";position:absolute;left:0;top:14px;width:11px;height:11px;border-radius:50%;background:#777db8}
+.timeline__date{font-size:12px;line-height:16px;color:#747a8b;font-weight:500}
+.timeline__company{margin-top:14px;font-size:24px;line-height:30px;font-weight:600;letter-spacing:-.02em;color:#2e313b}
+.timeline__role{margin-top:12px;font-size:var(--fs-md);line-height:22px;font-weight:500;color:#606677}
+.timeline__desc{margin-top:16px;font-size:var(--fs-sm);line-height:21px;color:var(--c-mute)}
+
+/* PROJECTS */
+.proj{background:var(--c-dark);color:#f5f5fa;padding:74px 0 102px}
+.proj .label{color:#a6aed9}
+.proj__head{margin-top:28px;display:flex;justify-content:space-between;align-items:flex-end}
+.proj__title{font-size:var(--fs-proj);line-height:86px;font-weight:600;letter-spacing:-.05em}
+.proj__lead{max-width:340px;margin-bottom:16px;font-size:15px;line-height:21px;color:#b0b5c7}
+.cards{margin-top:96px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{position:relative;height:408px;border-radius:var(--radius);padding:27px 28px 0;background-size:cover;background-position:center;overflow:hidden;color:#262a38}
+.card__eyebrow{font-size:9px;line-height:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#5a6278}
+.card__thumb{position:relative;margin:23px -13px 0;border-radius:14px;overflow:hidden;aspect-ratio:3.19/1}
+.card__thumb img{width:100%;height:100%;object-fit:cover}
+.card__play{position:absolute;width:19px;height:20px;background:#f7f8fd;clip-path:polygon(0 0,100% 50%,0 100%)}
+.card__title{margin-top:18px;font-size:26px;line-height:31px;font-weight:600;letter-spacing:-.03em;color:#262a38}
+.card__desc{margin-top:9px;font-size:13px;line-height:18px;color:#5a6278}
+.card__tools{margin-top:27px;font-size:10px;line-height:14px;font-weight:500;color:#5a6278}
+.card__go{position:absolute;right:28px;top:268px;width:40px;height:40px;border-radius:50%;background:#f9faff;color:#4c5574;display:flex;align-items:center;justify-content:center;font-size:21px}
+.card__logos{position:absolute;right:28px;bottom:26px;display:flex;gap:9px}
+.card__logos img{width:37px;height:36px}
+.card--dark{color:#fff}.card--dark .card__eyebrow,.card--dark .card__desc,.card--dark .card__tools{color:#d4dcee}
+.card--dark .card__title{color:#fff}.card--dark .card__go{background:#66738d;color:#fff}
+.card--r2 .card__thumb{margin-top:19px}.card--r2 .card__logos{bottom:30px}
+
+/* SKILLS */
+.skills{padding:82px 0 123px}
+.skills__grid{margin-top:33px;margin-right:45px;display:grid;grid-template-columns:1fr 270px 270px;gap:67px}
+.skills__title{font-size:var(--fs-skill);line-height:56px;font-weight:600;letter-spacing:-.04em;margin-top:-1px}
+.skills__col-label{font-size:10px;line-height:14px;font-weight:600;letter-spacing:.12em;color:#777d8f;margin:2px 0 25px}
+.skills__item{padding:13px 0 14px;border-top:1px solid #dfe1e9;font-size:17px;line-height:24px;font-weight:500;color:#454b5d}
+
+/* CONTACT */
+.contact{position:relative;background:var(--c-contact);padding:77px 0 91px;overflow:hidden}
+.contact__aurora{position:absolute;right:0;top:-90px;width:930px;max-width:none;pointer-events:none}
+.contact .wrap{position:relative}
+.contact__title{margin-top:69px;font-size:var(--fs-contact);line-height:76px;font-weight:600;letter-spacing:-.05em;color:#252832;margin-left:-3px}
+.contact__text{margin-top:72px;font-size:var(--fs-lg);line-height:27px;color:#656c80}
+.contact__foot{margin-top:136px;padding-bottom:55px;border-bottom:1px solid #cbd0e1;display:grid;grid-template-columns:550px 454px 1fr}
+.contact__email{font-size:var(--fs-md);line-height:22px;font-weight:500;color:#424a63}
+.contact__item{font-size:13px;line-height:18px;font-weight:500;color:#59617a;padding-top:2px}
+
+/* TABLET */
+@media (max-width:1024px){
+  :root{--pad-x:40px;--fs-h1:72px;--fs-about:44px;--fs-h2:40px;--fs-proj:64px;--fs-skill:40px;--fs-contact:56px}
+  .nav__toggle{display:block}
+  .nav__list{position:absolute;left:calc(-1 * var(--pad-x));right:calc(-1 * var(--pad-x));top:100%;margin:0;flex-direction:column;gap:0;
+    background:rgba(247,247,250,.98);border-bottom:1px solid var(--c-line);max-height:0;overflow:hidden;opacity:0;visibility:hidden;
+    transition:max-height .4s ease,opacity .3s ease,visibility 0s linear .4s}
+  .nav__list.is-open{max-height:420px;opacity:1;visibility:visible;transition:max-height .4s ease,opacity .3s ease}
+  .nav__link{display:block;padding:16px var(--pad-x);font-size:15px}
+  .hero{height:auto}
+  .hero__aurora{width:80%}.hero__light{left:50%;width:50%}
+  .hero__main{height:auto;padding:64px 0 48px;display:flex;flex-direction:column}
+  .hero__title{line-height:1.05;margin-left:-3px}
+  .hero__photo{position:relative;right:auto;top:auto;order:2;margin-top:48px;width:100%;max-width:346px;height:auto;aspect-ratio:346/434}
+  .hero__foot{padding:20px 0 24px}
+  .about__row,.exp__grid{grid-template-columns:1fr;gap:48px}
+  .about__body{margin-top:0}.about__title{line-height:1.12}
+  .about__photo{width:100%;max-width:390px;height:auto;aspect-ratio:390/470}
+  .exp{padding-bottom:96px}.exp__photos{grid-template-columns:1fr 1fr;gap:24px}.exp__photos img{width:100%}
+  .proj__lead{max-width:300px}.cards{margin-top:56px}
+  .card{height:auto;min-height:408px;padding-bottom:84px}.card__tools{margin-top:18px}
+  .skills__grid{grid-template-columns:1fr 1fr;margin-right:0;gap:48px}.skills__title{grid-column:1/-1}
+  .contact__foot{grid-template-columns:1fr 1fr;gap:24px 40px;margin-top:80px}
+}
+/* MOBILE */
+@media (max-width:768px){
+  :root{--pad-x:20px;--nav-h:72px;--fs-h1:52px;--fs-about:34px;--fs-h2:32px;--fs-proj:48px;--fs-skill:32px;--fs-contact:40px;--fs-lg:16px;--radius:20px}
+  .nav__logo{font-size:20px}
+  .hero__role{font-size:20px;margin-top:28px}.hero__actions{flex-wrap:wrap;gap:20px}
+  .btn{width:100%;max-width:218px}
+  .about__row{margin-top:32px}.about__text{margin-top:24px;line-height:25px}
+  .edu{flex-direction:column;gap:20px}.edu__crest{margin:0;order:-1}
+  .rule{margin-top:48px}
+  .exp{padding-top:48px}.exp__photos{grid-template-columns:1fr}.exp__grid{margin-top:28px}
+  .timeline__item{margin-bottom:48px}.timeline::before{height:calc(100% - 20px)}
+  .timeline__company{font-size:20px;line-height:26px}
+  .proj{padding:56px 0 72px}.proj__head{flex-direction:column;align-items:flex-start;gap:20px}.proj__lead{margin:0}
+  .proj__title{line-height:1.1}
+  .cards{grid-template-columns:1fr;gap:20px}
+  .card{padding:22px 20px 84px}.card__thumb{margin:18px -8px 0}.card__go{top:auto;bottom:30px;left:20px;right:auto}
+  .card__logos{right:20px}.card--r2 .card__logos{bottom:26px}
+  .card__title{font-size:22px;line-height:28px;margin-top:16px}
+  .skills{padding:56px 0 72px}.skills__grid{grid-template-columns:1fr;gap:32px}
+  .contact{padding:56px 0 64px}.contact__title{margin-top:40px;line-height:1.1}.contact__text{margin-top:28px}
+  .contact__foot{grid-template-columns:1fr;margin-top:56px;padding-bottom:32px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#beranda">Portofolio syahrul.</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi"><span class="nav__bar"></span></button>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link nav__link--active" href="#beranda">Beranda</a></li>
+          <li><a class="nav__link" href="#tentang">Tentang</a></li>
+          <li><a class="nav__link" href="#pengalaman">Pengalaman</a></li>
+          <li><a class="nav__link" href="#proyek">Proyek</a></li>
+          <li><a class="nav__link" href="#keahlian">Keahlian</a></li>
+          <li><a class="nav__link" href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <img class="hero__aurora" src="images/hero-aurora.png" alt="" aria-hidden="true">
+    <img class="hero__light" src="images/hero-light.png" alt="" aria-hidden="true">
+    <div class="wrap">
+      <div class="hero__main">
+        <span class="hero__eyebrow">Selamat Datang</span>
+        <h1 class="hero__title">Halo, saya <em>Syahrul Babu Salam.</em></h1>
+        <p class="hero__role">Multimedia &amp; IT Support.</p>
+        <p class="hero__text">Mengembangkan ide melalui desain grafis, dokumentasi visual, editing video, dan teknologi.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#proyek">Lihat Project</a>
+          <a class="link-arrow" href="#tentang">Tentang Saya ↓</a>
+        </div>
+        <div class="hero__photo"><img src="images/hero-portrait.jpg" alt="Potret Syahrul Babu Salam mengenakan kemeja putih"></div>
+      </div>
+      <div class="hero__foot">Gulir untuk melihat&nbsp;&nbsp; ↓</div>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="wrap">
+      <p class="label">01 / Tentang Saya</p>
+      <div class="about__row">
+        <div class="about__photo"><img src="images/about-portrait.jpg" alt="Syahrul Babu Salam berdiri dengan kemeja putih"></div>
+        <div class="about__body">
+          <h2 class="about__title">Halo, Saya <em>Syahrul Babu Salam.</em></h2>
+          <p class="about__text">Saya Syahrul Babu Salam, seorang desainer grafis dan praktisi multimedia. Sejak 2023, saya bekerja di <strong>PT TMNN Manufacturing Global</strong>, menangani desain grafis, dokumentasi foto dan video, serta kebutuhan visual perusahaan. Saat ini, saya juga berperan di bidang IT Support, meliputi troubleshooting komputer dan maintenance perangkat.</p>
+          <ul class="tags">
+            <li class="tags__item">Desain Grafis</li>
+            <li class="tags__item">Multimedia</li>
+            <li class="tags__item">IT Support</li>
+          </ul>
+          <div class="edu">
+            <div>
+              <p class="edu__label">PENDIDIKAN</p>
+              <p class="edu__title">Teknik Komputer dan Jaringan</p>
+              <p class="edu__school">Universitas Mandiri Subang · 2024–Sekarang</p>
+            </div>
+            <img class="edu__crest" src="images/crest.png" alt="Logo Universitas Mandiri">
+          </div>
+        </div>
+      </div>
+      <div class="rule"></div>
+    </div>
+  </section>
+
+  <section class="exp" id="pengalaman">
+    <div class="wrap">
+      <p class="label">02 / Pengalaman Kerja</p>
+      <div class="exp__grid">
+        <div>
+          <h2 class="exp__title">Pengalaman Kerja</h2>
+          <div class="exp__photos">
+            <img src="images/exp-1.jpg" alt="Gedung kantor PT TMNN Manufacturing Global">
+            <img src="images/exp-2.jpg" alt="Gedung pabrik PT YC TEC Indonesia">
+          </div>
+        </div>
+        <ol class="timeline" style="list-style:none">
+          <li class="timeline__item">
+            <p class="timeline__date">Februari 2023 — Sekarang</p>
+            <h3 class="timeline__company">PT TMNN Manufacturing Global</h3>
+            <p class="timeline__role">Staff ESG Multimedia / IT Support</p>
+            <p class="timeline__desc">Membuat desain grafis, dokumentasi foto/video, animasi motion graphic, video, serta materi visual dan TMNN Journal.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2021 — 2022</p>
+            <h3 class="timeline__company">PT YC TEC Indonesia</h3>
+            <p class="timeline__role">Quality Assurance</p>
+            <p class="timeline__desc">Quality Assurance di PT YC TEC Indonesia, Purwakarta, mengontrol kualitas Outsole sepatu dari kebersihan washing dan kontrol ukuran item</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj" id="proyek">
+    <div class="wrap">
+      <p class="label">03 / Proyek</p>
+      <div class="proj__head">
+        <h2 class="proj__title">Project.</h2>
+        <p class="proj__lead">Berikut beberapa project yang pernah Saya kerjakan</p>
+      </div>
+      <div class="cards">
+        <article class="card" style="background-image:url(images/card-bg-1.jpg)">
+          <p class="card__eyebrow">01 / Komunikasi Visual</p>
+          <div class="card__thumb"><img src="images/proj-1.jpg" alt="Kumpulan poster dan publikasi desain grafis"></div>
+          <h3 class="card__title">Desain Grafis</h3>
+          <p class="card__desc">Desain poster, publikasi, layout, label, dan materi informasi.</p>
+          <p class="card__tools">Photoshop · Illustrator · Canva</p>
+          <span class="card__go" aria-hidden="true">↗</span>
+          <div class="card__logos"><img src="images/logo-ps.png" alt="Adobe Photoshop"><img src="images/logo-ai.png" alt="Adobe Illustrator"><img src="images/logo-canva.png" alt="Canva"></div>
+        </article>
+        <article class="card card--dark" style="background-image:url(images/card-bg-2.jpg)">
+          <p class="card__eyebrow">02 / Cerita dalam Video</p>
+          <div class="card__thumb"><img src="images/proj-2.jpg" alt="Cuplikan dokumentasi video kegiatan perusahaan">
+            <i class="card__play" style="left:10.9%;top:38%"></i><i class="card__play" style="left:36.6%;top:38%"></i><i class="card__play" style="left:62%;top:38%"></i><i class="card__play" style="left:86.5%;top:38%"></i></div>
+          <h3 class="card__title">Dokumentasi Video</h3>
+          <p class="card__desc">Dokumentasi kegiatan dan acara perusahaan.</p>
+          <p class="card__tools">CapCut · Premiere Pro</p>
+          <span class="card__go" aria-hidden="true">↗</span>
+          <div class="card__logos"><img src="images/logo-capcut.png" alt="CapCut"><img src="images/logo-pr.png" alt="Adobe Premiere Pro"></div>
+        </article>
+        <article class="card card--r2" style="background-image:url(images/card-bg-3.jpg)">
+          <p class="card__eyebrow">03 / Animasi &amp; Gerak</p>
+          <div class="card__thumb"><img src="images/proj-3.jpg" alt="Materi infografis dan animasi bergerak">
+            <i class="card__play" style="left:15.1%;top:44%"></i><i class="card__play" style="left:48.1%;top:44%"></i><i class="card__play" style="left:81.3%;top:44%"></i></div>
+          <h3 class="card__title">Motion Graphic</h3>
+          <p class="card__desc">Animasi bumper, infografis bergerak, dan materi visual digital.</p>
+          <p class="card__tools">After Effects · CapCut</p>
+          <span class="card__go" aria-hidden="true">↗</span>
+          <div class="card__logos"><img src="images/logo-ae.png" alt="Adobe After Effects"><img src="images/logo-capcut.png" alt="CapCut"></div>
+        </article>
+        <article class="card card--r2" style="background-image:url(images/card-bg-4.jpg)">
+          <p class="card__eyebrow">04 / Tata Letak &amp; Ruang</p>
+          <div class="card__thumb"><img src="images/proj-4.jpg" alt="Denah dan perencanaan tata letak ruang kerja"></div>
+          <h3 class="card__title">Layout &amp; Perencanaan</h3>
+          <p class="card__desc">Eksplorasi tata letak ruang, fasilitas, dan penataan area kerja.</p>
+          <p class="card__tools">Sketchup 3D · Illustrator · Photoshop</p>
+          <span class="card__go" aria-hidden="true">↗</span>
+          <div class="card__logos"><img src="images/logo-sketchup.png" alt="SketchUp"><img src="images/logo-ai.png" alt="Adobe Illustrator"><img src="images/logo-ps.png" alt="Adobe Photoshop"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="keahlian">
+    <div class="wrap">
+      <p class="label">04 / Keahlian</p>
+      <div class="skills__grid">
+        <h2 class="skills__title">Keterampilan Visual.<br>dan Teknis</h2>
+        <div>
+          <p class="skills__col-label">KREATIF</p>
+          <ul><li class="skills__item">Desain Grafis</li><li class="skills__item">Multimedia</li><li class="skills__item">Editing Video</li><li class="skills__item">Motion Graphic</li></ul>
+        </div>
+        <div>
+          <p class="skills__col-label">TEKNIS</p>
+          <ul><li class="skills__item">IT Support</li><li class="skills__item">Software &amp; Hardware</li><li class="skills__item">Basic Networking</li><li class="skills__item">Computer Maintenance</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <img class="contact__aurora" src="images/contact-aurora.png" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="label">05 / Kontak</p>
+      <h2 class="contact__title">Hubungi Saya</h2>
+      <p class="contact__text">Terbuka untuk&nbsp; kolaborasi, dan kesempatan baru di bidang kreatif.</p>
+      <footer class="contact__foot">
+        <a class="contact__email" href="mailto:syahrulbabusalam20@gmail.com">syahrulbabusalam20@gmail.com&nbsp;&nbsp; ↗</a>
+        <a class="contact__item" href="tel:+6283871791505">Telepon / 0838 7179 1505&nbsp;&nbsp; ↗</a>
+        <p class="contact__item">Ciasem, Subang, Jawa Barat</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var btn = document.querySelector('.nav__toggle');
+  var menu = document.getElementById('menu');
+  function set(open) {
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+    menu.classList.toggle('is-open', open);
+  }
+  btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1024) set(false); });
+})();
+</script>
+<!-- ==========================================================================
+     MODE EDIT (tersembunyi untuk pengunjung)
+     Aktifkan: buka alamat situs diakhiri  ?edit   (contoh: .../?edit)
+               atau tekan Ctrl+Shift+E.
+     Perubahan hanya ada di browser kamu sampai ditekan "Simpan" lalu file
+     index.html yang terunduh diunggah ke GitHub. Pengunjung tidak bisa
+     mengubah situs walau membuka ?edit.
+     ========================================================================== -->
+<style id="ed-style">
+html.ed-on [contenteditable]{cursor:text;outline:1px dashed transparent;outline-offset:3px;transition:outline-color .15s}
+html.ed-on [contenteditable]:hover{outline-color:rgba(96,102,166,.65)}
+html.ed-on [contenteditable]:focus{outline:2px solid #6066a6}
+html.ed-on .ed-img{cursor:pointer;outline:2px dashed transparent;outline-offset:-2px;transition:outline-color .15s,filter .15s}
+html.ed-on .ed-img:hover{outline-color:#0c8ce9;filter:brightness(.92)}
+.ed-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);padding:12px;width:max-content;max-width:calc(100vw - 24px);
+  border-radius:16px;background:#191b22;color:#fff;font:500 13px/1.4 "Inter",system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.35);z-index:2147483647}
+.ed-bar [hidden]{display:none!important}
+.ed-hint{font-size:12px;color:#b9bcd0;margin:0 4px 10px;text-align:center}
+.ed-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ed-bar button{font:inherit;color:#fff;background:#2c3241;border:0;border-radius:10px;padding:9px 14px;cursor:pointer}
+.ed-bar button:hover{background:#3a4156}
+.ed-bar .ed-primary{background:#5c62b2}.ed-bar .ed-primary:hover{background:#6e74c6}
+.ed-link{margin:0 0 10px}.ed-link label{display:flex;gap:8px;align-items:center}
+.ed-link input{flex:1;min-width:220px;padding:8px 10px;border-radius:8px;border:1px solid #3a4156;background:#0f1117;color:#fff;font:inherit}
+.ed-colors{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px 14px;max-height:36vh;overflow:auto;margin:0 0 10px;padding:4px}
+.ed-colors label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.ed-colors input{width:34px;height:24px;padding:0;border:0;background:none;cursor:pointer}
+</style>
+<script id="ed-script">
+(function () {
+  var COLORS = [['--c-bg', 'Latar halaman'], ['--c-ink', 'Teks utama'], ['--c-body', 'Teks paragraf'], ['--c-accent', 'Aksen label'],
+    ['--c-blue', 'Warna nama (biru)'], ['--c-dark', 'Latar section Project'], ['--c-contact', 'Latar section Kontak'], ['--c-tag', 'Latar tag']];
+  var SKIP = '.ed-ui, script, style, svg, .nav__toggle, .nav__toggle *, .card__go';
+  var root = document.documentElement;
+  var on = false, dirty = false, bar, linkRow, linkIn, fileIn, curLink = null, curImg = null;
+
+  function hasText(el) { for (var n = el.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && n.nodeValue.trim()) return true; return false; }
+  function mark() {
+    document.querySelectorAll('body *').forEach(function (el) {
+      if (el.closest(SKIP)) return;
+      if (el.tagName === 'IMG') { if (el.getAttribute('aria-hidden') !== 'true') el.classList.add('ed-img'); return; }
+      if (hasText(el)) { el.setAttribute('contenteditable', 'true'); el.setAttribute('spellcheck', 'false'); }
+    });
+  }
+  function showLink(a) { curLink = a; linkRow.hidden = !a; if (a) linkIn.value = a.getAttribute('href') || ''; }
+
+  function build() {
+    bar = document.createElement('div'); bar.className = 'ed-bar ed-ui';
+    bar.innerHTML =
+      '<div class="ed-hint">✎ Mode edit · klik teks untuk mengetik · klik foto untuk mengganti · klik tombol/link untuk ubah tujuan · Ctrl+S simpan</div>' +
+      '<div class="ed-link" hidden><label>Link: <input type="text" placeholder="#about  /  https://…  /  mailto:nama@email.com"></label></div>' +
+      '<div class="ed-colors" hidden></div>' +
+      '<div class="ed-row"><button type="button" data-a="colors">🎨 Warna</button><button type="button" data-a="save" class="ed-primary">💾 Simpan index.html</button><button type="button" data-a="exit">✕ Keluar (batalkan)</button></div>' +
+      '<input type="file" accept="image/*" hidden>';
+    linkRow = bar.querySelector('.ed-link'); linkIn = linkRow.querySelector('input'); fileIn = bar.querySelector('input[type=file]');
+    linkIn.addEventListener('input', function () { if (curLink) { curLink.setAttribute('href', linkIn.value); dirty = true; } });
+    var panel = bar.querySelector('.ed-colors'), cs = getComputedStyle(root);
+    COLORS.forEach(function (c) {
+      var l = document.createElement('label'); l.textContent = c[1];
+      var i = document.createElement('input'); i.type = 'color'; i.value = cs.getPropertyValue(c[0]).trim();
+      i.addEventListener('input', function () { root.style.setProperty(c[0], i.value); dirty = true; });
+      l.appendChild(i); panel.appendChild(l);
+    });
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return; var a = b.getAttribute('data-a');
+      if (a === 'colors') panel.hidden = !panel.hidden; else if (a === 'save') save(); else if (a === 'exit') stop();
+    });
+    fileIn.addEventListener('change', function () {
+      var f = fileIn.files[0]; if (!f || !curImg) return;
+      createImageBitmap(f).then(function (bm) {
+        var r = Math.min(1, 1400 / Math.max(bm.width, bm.height)), cv = document.createElement('canvas');
+        cv.width = Math.round(bm.width * r); cv.height = Math.round(bm.height * r);
+        cv.getContext('2d').drawImage(bm, 0, 0, cv.width, cv.height);
+        curImg.removeAttribute('srcset');
+        curImg.src = f.type === 'image/png' ? cv.toDataURL('image/png') : cv.toDataURL('image/jpeg', 0.85);
+        dirty = true; fileIn.value = '';
+      });
+    });
+  }
+
+  function start() { if (on) return; on = true; root.classList.add('ed-on'); mark(); if (!bar) build(); document.body.appendChild(bar); }
+  function stop() {
+    if (dirty && !confirm('Perubahan yang belum disimpan akan hilang. Keluar dari mode edit?')) return;
+    dirty = false; location.href = location.pathname;
+  }
+
+  function save() {
+    var clone = root.cloneNode(true);
+    clone.querySelectorAll('.ed-ui').forEach(function (n) { n.remove(); });
+    clone.querySelectorAll('[contenteditable]').forEach(function (n) { n.removeAttribute('contenteditable'); n.removeAttribute('spellcheck'); });
+    clone.querySelectorAll('.ed-img').forEach(function (n) { n.classList.remove('ed-img'); if (!n.getAttribute('class')) n.removeAttribute('class'); });
+    clone.classList.remove('ed-on'); if (!clone.getAttribute('class')) clone.removeAttribute('class');
+    clone.querySelectorAll('.nav__list.is-open').forEach(function (n) { n.classList.remove('is-open'); });
+    var t = clone.querySelector('.nav__toggle'); if (t) { t.setAttribute('aria-expanded', 'false'); }
+    var a = document.createElement('a'); a.className = 'ed-ui';
+    a.href = URL.createObjectURL(new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html' }));
+    a.download = 'index.html'; document.body.appendChild(a); a.click(); a.remove(); dirty = false;
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'e') { e.preventDefault(); on ? stop() : start(); return; }
+    if (!on) return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); save(); return; }
+    if (e.target.isContentEditable && e.key === 'Enter') { e.preventDefault(); document.execCommand('insertLineBreak'); }
+  }, true);
+  document.addEventListener('paste', function (e) {
+    if (!on || !e.target.isContentEditable) return;
+    e.preventDefault(); document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text/plain'));
+  }, true);
+  document.addEventListener('click', function (e) {
+    if (!on || !e.target.closest || e.target.closest('.ed-ui')) return;
+    var img = e.target.closest('.ed-img');
+    if (img) { e.preventDefault(); curImg = img; fileIn.click(); return; }
+    var a = e.target.closest('a'); showLink(a || null);
+    if (a) e.preventDefault();
+  }, true);
+  document.addEventListener('input', function (e) { if (on && !e.target.closest('.ed-ui')) dirty = true; });
+  window.addEventListener('beforeunload', function (e) { if (on && dirty) { e.preventDefault(); e.returnValue = ''; } });
+
+  if (/[?&]edit\b/.test(location.search)) start();
+})();
+</script>
+
+</body>
+</html>
